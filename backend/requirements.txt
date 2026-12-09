@@ -1,0 +1,34 @@
+torch
+transformers
+Pillow
+sentencepiece
+protobuf
+numpy
+tqdm
+accelerate
+psutil
+diffusers
+safetensors
+# xformers  (optional; must match your exact torch version, often fails on Windows)
+# triton
+scipy
+fastapi
+uvicorn
+pydantic
+python-multipart
+aiofiles
+python-jose[cryptography]
+passlib[bcrypt]
+torchvision
+GPUtil
+# asyncio  (built into Python - the pip package is an old broken backport, do not install)
+aiohttp
+# concurrent-futures
+# spacy  (only needed if you start using models/character_detector.py)
+starlette
+python-dotenv
+# traceback
+pytest
+black
+flake8
+mypy

@@ -1,0 +1,25 @@
+# Secrets - never commit these
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated / runtime files
+backend/app.log
+backend/cartoon_output/
+backend/data/
+
+# Node
+node_modules/
+chatbot-frontend/build/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
